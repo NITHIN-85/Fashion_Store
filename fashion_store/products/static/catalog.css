@@ -1,0 +1,220 @@
+
+/* General Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8f8f8;
+    color: #222;
+}
+
+.catalog-page {
+    padding: 40px 6%;
+}
+
+/* Page Heading */
+
+.catalog-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.catalog-heading h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.catalog-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Category Banner */
+
+.catalog-banner {
+    min-height: 220px;
+    background: #252525;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px 50px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+}
+
+.catalog-banner h2 {
+    font-size: 34px;
+    margin: 0 0 10px;
+}
+
+.catalog-banner p {
+    font-size: 15px;
+    color: #ddd;
+}
+
+/* Product Grid */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Product Card */
+
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Product Image */
+
+.product-image {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    background: #eee;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.07);
+}
+
+/* Discount Badge */
+
+.discount-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #d97706;
+    color: white;
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Product Details */
+
+.product-details {
+    padding: 17px;
+}
+
+.product-details h3 {
+    font-size: 17px;
+    margin: 0 0 8px;
+}
+
+.product-category {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.product-rating {
+    color: #e6a000;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.old-price {
+    color: #999;
+    font-size: 14px;
+    text-decoration: line-through;
+    margin-left: 7px;
+    font-weight: normal;
+}
+
+/* Buttons */
+
+.product-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.add-cart {
+    flex: 1;
+    text-align: center;
+    background: #222;
+    color: white;
+    padding: 11px 5px;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.add-cart:hover {
+    background: #d97706;
+}
+
+.wishlist {
+    border: 1px solid #ddd;
+    background: white;
+    color: #333;
+    padding: 9px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Responsive */
+
+@media(max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    .catalog-page {
+        padding: 25px 4%;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog-heading h1 {
+        font-size: 27px;
+    }
+
+    .catalog-banner {
+        padding: 25px;
+    }
+
+    .catalog-banner h2 {
+        font-size: 26px;
+    }
+
+    .product-image {
+        height: 300px;
+    }
+}

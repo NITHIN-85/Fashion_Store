@@ -1,0 +1,185 @@
+
+/* Main Navbar */
+
+.fashion-navbar {
+    width: 100%;
+    min-height: 75px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6%;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+/* Logo */
+
+.nav-logo a {
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #222222;
+}
+
+.nav-logo span {
+    color: #d97706;
+}
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d97706;
+}
+
+/* Dropdown Menu */
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 170px;
+    background: #ffffff;
+    list-style: none;
+    padding: 12px 0;
+    margin: 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    border-radius: 6px;
+}
+
+.dropdown-menu li {
+    padding: 10px 18px;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+    display: block;
+}
+
+/* Right Side Actions */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-icon {
+    text-decoration: none;
+    color: #333333;
+    font-size: 23px;
+    transition: 0.3s;
+}
+
+.nav-icon:hover {
+    color: #d97706;
+}
+
+.login-btn {
+    background: #222222;
+    color: #ffffff;
+    padding: 10px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #d97706;
+    color: #ffffff;
+}
+
+/* Mobile Menu */
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .fashion-navbar {
+        flex-wrap: wrap;
+        padding: 15px 5%;
+    }
+
+    .menu-icon {
+        display: block;
+        order: 2;
+    }
+
+    .nav-actions {
+        order: 3;
+        gap: 12px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 20px;
+        padding: 20px 0;
+        order: 4;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .dropdown-menu {
+        position: static;
+        box-shadow: none;
+        padding-left: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .nav-logo a {
+        font-size: 22px;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .login-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+}
